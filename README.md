@@ -2,13 +2,13 @@
   <img src="img/banner.svg" width="100%" alt="Frzkyy, Informatics Engineering student interested in cybersecurity, computer networking, and software engineering" />
 </p>
 
-<p align="center"><img src="img/h-about.svg" width="100%" alt="About Me" /></p>
+<p align="center"><img src="img/sec-about.svg" width="100%" alt="About Me" /></p>
 
 <p align="center">
   Informatics Engineering student interested in <b>cybersecurity</b>, <b>computer networking</b>, and <b>software engineering</b>.
 </p>
 
-<p align="center"><img src="img/h-languages.svg" width="100%" alt="Languages" /></p>
+<p align="center"><img src="img/sec-languages.svg" width="100%" alt="Languages" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
 </p>
 
-<p align="center"><img src="img/h-tools.svg" width="100%" alt="Tools" /></p>
+<p align="center"><img src="img/sec-tools.svg" width="100%" alt="Tools" /></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white" alt="NetBeans" />
 </p>
 
-<p align="center"><img src="img/h-projects.svg" width="100%" alt="Projects" /></p>
+<p align="center"><img src="img/sec-projects.svg" width="100%" alt="Projects" /></p>
 
 <p align="center">
   <a href="https://github.com/Frzkyy/handevo"><img src="img/handevo.svg" width="100%" alt="Handevo: Offline-first Android app for monitoring hand hygiene compliance" /></a>
@@ -48,7 +48,7 @@
   <a href="https://github.com/Frzkyy/kasir"><img src="img/kasir.svg" width="32%" alt="Kasir: Simple cashier program with cart, discounts, and change (team project)" /></a>
 </p>
 
-<p align="center"><img src="img/h-stats.svg" width="100%" alt="GitHub Stats" /></p>
+<p align="center"><img src="img/sec-stats.svg" width="100%" alt="GitHub Stats" /></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Frzkyy&background=161b22&ring=f2dc9b&fire=f2dc9b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=f2dc9b&sideLabels=e8edf8&dates=9da7b3&stroke=30363d&hide_border=true" height="165" alt="GitHub streak" />
