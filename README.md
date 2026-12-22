@@ -1,57 +1,37 @@
-<h1 align="center">🪐 Frzkyy</h1>
+<p align="center">
+  <img src="img/banner.svg" width="100%" alt="Frzkyy, Informatics Engineering student interested in cybersecurity, computer networking, and software engineering" />
+</p>
 
-###
+<h3 align="center">Languages</h3>
 
-I am an Informatics Engineering student with interest in `Cybersecurity`,`Computer Networking` and `Software Engineering`
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-2f6bd0?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-2f6bd0?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-2f6bd0?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C%23-2f6bd0?style=for-the-badge" alt="C#" />
+  <img src="https://img.shields.io/badge/Java-2f6bd0?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Rust-2f6bd0?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/JavaScript-2f6bd0?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML-2f6bd0?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-2f6bd0?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+</p>
 
-<div align="center">
+<h3 align="center">Tools</h3>
 
-  <!--<img src="https://github-readme-stats.shion.dev/api?username=Frzkyy&theme=dark&hide_border=false&include_all_commits=true&count_private=false" /><br/>-->
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-1d2a4a?style=for-the-badge&logo=git&logoColor=f2dc9b" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-1d2a4a?style=for-the-badge&logo=linux&logoColor=f2dc9b" alt="Linux" />
+  <img src="https://img.shields.io/badge/Ubuntu-1d2a4a?style=for-the-badge&logo=ubuntu&logoColor=f2dc9b" alt="Ubuntu" />
+  <img src="https://img.shields.io/badge/Docker-1d2a4a?style=for-the-badge&logo=docker&logoColor=f2dc9b" alt="Docker" />
+</p>
 
-  <img src="https://streak-stats.demolab.com/?user=Frzkyy&theme=dark&hide_border=false" /><br/>
+<h3 align="center">Projects</h3>
 
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Frzkyy&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact"  />
+<p align="center">Coming soon.</p>
 
-</div>
+<h3 align="center">GitHub Stats</h3>
 
----
-
-<div align="center">
-    <img src=img/phoebe.png>
-</div>
-
-### Projects:
-
-`Coming Soon`
-
-
----
-
-###
-
-<h3 align="left">Languages and Tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/ubuntu/E95420" height="40" alt="ubuntu logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="docker logo"  />
-</div>
-
-###
-
----
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Frzkyy&background=1d2a4a&ring=f2dc9b&fire=f2dc9b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=f2dc9b&sideLabels=e8edf8&dates=a9bde6&stroke=2f6bd0&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Frzkyy&layout=compact&bg_color=1d2a4a&title_color=f2dc9b&text_color=e8edf8&hide_border=true" height="165" alt="Most used languages" />
+</p>
