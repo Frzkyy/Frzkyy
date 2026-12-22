@@ -25,9 +25,14 @@
   <img src="https://img.shields.io/badge/Docker-1d2a4a?style=for-the-badge&logo=docker&logoColor=f2dc9b" alt="Docker" />
 </p>
 
-<h3 align="center">Projects</h3>
+<h3 align="center">Favorite Projects</h3>
 
-<p align="center">Coming soon.</p>
+<p align="center">
+  <a href="https://github.com/Frzkyy/hand-hygiene-monitor"><img src="img/hand-hygiene-monitor.svg" width="49%" alt="Hand Hygiene Monitor: Records and monitors hand hygiene practice in hospitals" /></a>
+  <a href="https://github.com/Frzkyy/HomeMate"><img src="img/HomeMate.svg" width="49%" alt="HomeMate: Desktop app for household tasks, supplies, and finances" /></a>
+  <a href="https://github.com/Frzkyy/VirusNet"><img src="img/VirusNet.svg" width="49%" alt="VirusNet: Virus spread simulation built on data structures (team project)" /></a>
+  <a href="https://github.com/Frzkyy/kasir"><img src="img/kasir.svg" width="49%" alt="Kasir: Simple cashier program with cart, discounts, and change" /></a>
+</p>
 
 <h3 align="center">GitHub Stats</h3>
 
