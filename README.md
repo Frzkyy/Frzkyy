@@ -1,16 +1,17 @@
 <p align="center">
   <img src="img/banner.svg" width="100%" alt="Frzkyy, Informatics Engineering student interested in cybersecurity, computer networking, and software engineering" />
 </p>
-	
-<p align="center"><img src="img/about.svg" width="100%" alt="About Me: Informatics Engineering student interested in cybersecurity, computer networking, and software engineering." /></p>
 
-<p align="center"><img src="img/sec-skills.svg" width="100%" alt="Languages and Tools" /></p>
+<p align="center"><img src="img/terminal-about.svg" width="100%" alt="About Me: Informatics Engineering student interested in cybersecurity, computer networking, and software engineering." /></p>
 
 
-<p align="center"><img src="img/skills.svg" width="100%" alt="web: HTML, CSS, JavaScript; app: Python, Java, Kotlin, C#; systems: C, C++, Rust; os: Linux, Ubuntu, Windows, Fedora; devops: Git, Docker, Gradle; ide: Android Studio, IntelliJ IDEA, NetBeans, VS Code; ai: Claude, ChatGPT, Antigravity" /></p>
+<p align="center"><img src="img/head-skills.svg" width="100%" alt="Languages and Tools" /></p>
 
 
-<p align="center"><img src="img/sec-projects.svg" width="100%" alt="Projects" /></p>
+<p align="center"><img src="img/panel-skills.svg" width="100%" alt="web: HTML, CSS, JavaScript; app: Python, Java, Kotlin, C#; systems: C, C++, Rust; os: Linux, Ubuntu, Windows, Fedora; devops: Git, Docker, Gradle; ide: Android Studio, IntelliJ IDEA, NetBeans, VS Code; ai: Claude, ChatGPT, Antigravity" /></p>
+
+
+<p align="center"><img src="img/head-projects.svg" width="100%" alt="Projects" /></p>
 
 
 <p align="center">
@@ -24,7 +25,7 @@
 </p>
 
 
-<p align="center"><img src="img/sec-stats.svg" width="100%" alt="GitHub Stats" /></p>
+<p align="center"><img src="img/head-stats.svg" width="100%" alt="GitHub Stats" /></p>
 
 
 <p align="center">
